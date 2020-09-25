@@ -1,0 +1,1 @@
+Tervetuloa numeroryhmän wikiin! Jos sinulla on kysymyksiä käyttäen sovellusta, löytää vikoja, että haluat kertoa meille, tai vain haluavat saada yhteyttä ja antaa palautetta, kerro minulle lähettämällä meille sähköpostia osoitteeseen support@morevoltage.com.
