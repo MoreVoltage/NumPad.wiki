@@ -1,0 +1,1 @@
+Numpad sitesine hoşgeldin! Uygulamayı kullanma herhangi bir sorun varsa bize anlatmak, ya da sadece görüş bildirmek için temasa geçmek istiyorum vermek istiyoruz ki herhangi bir hata bulmak, support@morevoltage.com adresine bir e-posta göndererek lütfen bana bildirin.
