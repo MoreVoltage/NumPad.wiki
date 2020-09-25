@@ -1,0 +1,1 @@
+Benvingut a el teclat numèric wiki! Si vostè té algun problema amb l'aplicació, trobar errors que desitja informar-nos, o simplement vol posar-se en contacte per proporcionar informació, si us plau m'ho saber enviant un correu electrònic a support@morevoltage.com.
