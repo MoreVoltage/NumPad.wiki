@@ -1,0 +1,1 @@
+Dobrodošli na numeričkom dijelu tipkovnice wiki! Ako imate bilo kakvih pitanja u aplikaciji, naći nikakve greške koje želite da nas obavijestite o tome, ili jednostavno želite doći u dodir dati povratne informacije, molim javite mi slanjem e-mail na support@morevoltage.com.
