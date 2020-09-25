@@ -1,0 +1,1 @@
+Selamat datang ke wiki numpad! Jika anda mempunyai sebarang isu dengan menggunakan aplikasi, mencari apa-apa bug yang anda ingin memberitahu kami mengenai, atau hanya mahu untuk berhubung memberikan maklum balas, sila maklumkan kepada saya dengan menghantar e-mel kepada kami di support@morevoltage.com.
