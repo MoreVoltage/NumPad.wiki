@@ -1,0 +1,1 @@
+Bienvenido al teclado numérico wiki! Si usted tiene algún problema con la aplicación, encontrar errores que desea informarnos, o simplemente quiere ponerse en contacto para proporcionar información, por favor hágamelo saber enviando un correo electrónico a support@morevoltage.com.
