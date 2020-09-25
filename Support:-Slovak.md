@@ -1,0 +1,1 @@
+Vitajte v NumPad wiki! Ak máte nejaké problémy s používaním aplikácie, nájdete nejaké chyby, ktoré by ste chceli s nami podeliť o, alebo len chcete dostať do kontaktu vyjadriť ich názor, dajte mi prosím vedieť zaslaním e-mailu na support@morevoltage.com.
