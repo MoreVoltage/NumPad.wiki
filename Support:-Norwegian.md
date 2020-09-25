@@ -1,0 +1,1 @@
+Velkommen til numpad wikien! Hvis du har noen problemer med å bruke programmet, finner noen feil som du har lyst til å fortelle oss om, eller bare ønsker å komme i kontakt for å gi tilbakemeldinger, vennligst gi meg beskjed ved å sende oss en epost på support@morevoltage.com.
