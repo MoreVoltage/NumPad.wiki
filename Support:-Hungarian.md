@@ -1,0 +1,1 @@
+Üdvözöljük a Numpad wiki! Ha bármilyen kérdés az alkalmazás használatával, bármilyen hibát, hogy azt szeretné, hogy tudassa velünk, vagy csak szeretné felvenni a kapcsolatot, hogy visszajelzést adjon, kérem tudassa velem küldött nekünk egy e-mailt a support@morevoltage.com.
